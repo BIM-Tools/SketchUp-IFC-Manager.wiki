@@ -11,7 +11,7 @@ Features added to SketchUp:
  * classify sketchup components with NL-SfB codes
  * Edit Sketchup properties for name, material and layer
 
-**Paint properties tool:**
+**[Paint properties tool](https://github.com/BIM-Tools/SketchUp-IFC-Manager/wiki/Paint-properties-tool):**
 * clone all mentioned properties from one component to another.
 
 **IFC Export tool:**
