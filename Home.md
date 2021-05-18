@@ -3,7 +3,7 @@
 SketchUp-IFC-Manager is an extension that helps you to add more useful information to IFC models created with SketchUp..
 It’s created around the dutch “BIM basis ILS” initiative that tries to achieve a basic
 Information delivery specification for the dutch building industry (http://www.bimloket.nl/BIMbasisILS)
- 
+  
 Features added to SketchUp:
 
 **Edit IFC properties window:**
